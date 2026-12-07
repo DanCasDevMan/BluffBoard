@@ -40,8 +40,9 @@ To play with phones on the office Wi-Fi, run the client with `npx ng serve --por
 The `Dockerfile` builds one container that serves both the Angular app and the SignalR hub. `render.yaml` describes the service for Render.
 
 1. Push this repo to GitHub.
-2. In the [Render dashboard](https://dashboard.render.com), choose **New > Blueprint** and pick the repo. Render builds the container and redeploys on every push to `main`.
-3. Share the `https://bluffboard-xxxx.onrender.com` URL. The lobby's QR code and invite link use it automatically.
+2. In the [Render dashboard](https://dashboard.render.com), choose **New > Blueprint** and pick the repo. Render builds the container.
+   - The live service was created from the repo's public URL, so pushes don't redeploy automatically. After a push, use **Manual Deploy > Deploy latest commit** on the service. To get automatic deploys, give Render's GitHub app access to this repo.
+3. Share the URL: **https://bluffboard.onrender.com**. The lobby's QR code and invite link use it automatically.
 
 Things to know about the free plan:
 
