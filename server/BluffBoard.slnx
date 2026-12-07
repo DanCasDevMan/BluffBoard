@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BluffBoard.Server.Tests/BluffBoard.Server.Tests.csproj" />
+  <Project Path="BluffBoard.Server/BluffBoard.Server.csproj" />
+</Solution>
